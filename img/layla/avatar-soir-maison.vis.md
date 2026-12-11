@@ -1,0 +1,7 @@
+## Image (generated) by Layla - 2026-12-11 21:52 UTC
+### Context
+Made by a program I ran on my computer: /code/resize-layla/resize.sh
+### Vision
+A close-up portrait photograph, likely a selfie, of a woman with curly brown hair that falls to her shoulders. She wears thin, round metal-framed eyeglasses and has light brown eyes, a fair complexion, and a faint closed-mouth smile directed at the camera. Her head tilts slightly and she leans her shoulder against a gray couch cushion, with her arm and shoulder visible across the lower left of the frame. She is dressed in a fitted white tank top or camisole with thin straps; the fabric is gathered and stretched across her chest.
+
+The setting is indoors, in a dimly lit living room. Behind her to the right is an olive-green couch cushion and, farther back, a soft-glowing lampshade on a stand, casting a warm yellow-orange light that illuminates the right side of the scene and creates a soft bokeh glow on the wall. A small framed picture or mirror edge is partially visible at the very top right. The overall color palette is warm—creamy skin tones, brown hair, white top, and muted green and tan furniture—under low evening light. The framing is a tight, front-on shot of the upper body and face, typical of a casual personal photo. There is no visible text, caption, or watermark in the image. The mood is relaxed and intimate. The image appears to be a processed/edited photograph (a selfie), probably resized by a script, with standard photographic detail and no visible distortion.
